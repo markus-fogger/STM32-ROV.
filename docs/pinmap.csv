@@ -1,0 +1,17 @@
+function,proposed_signal,mcu_port_pin,package_pin,peripheral_or_af,connector,status,notes
+ESC1,PWM,TBD,TBD,TBD,J_ESC1,planned,Select ESC protocol first
+ESC2,PWM,TBD,TBD,TBD,J_ESC2,future,
+ESC3,PWM,TBD,TBD,TBD,J_ESC3,future,
+ESC4,PWM,TBD,TBD,TBD,J_ESC4,future,
+ESC5,PWM,TBD,TBD,TBD,J_ESC5,future,
+ESC6,PWM,TBD,TBD,TBD,J_ESC6,future,
+ESC7,PWM,TBD,TBD,TBD,J_ESC7,future,
+ESC8,PWM,TBD,TBD,TBD,J_ESC8,future,
+IMU,I2C_SCL,TBD,TBD,TBD,J_IMU,planned,
+IMU,I2C_SDA,TBD,TBD,TBD,J_IMU,planned,
+PC_LINK,UART_TX,TBD,TBD,TBD,J_UART,planned,ST-Link VCP connection to be verified on Nucleo
+PC_LINK,UART_RX,TBD,TBD,TBD,J_UART,planned,
+VOLTAGE,ADC,TBD,TBD,TBD,J_SENSE,future,Voltage divider required
+LEAK,GPIO_IN,TBD,TBD,TBD,J_LEAK,future,
+SWD,SWDIO,TBD,TBD,SWD,J_SWD,planned,
+SWD,SWCLK,TBD,TBD,SWD,J_SWD,planned,

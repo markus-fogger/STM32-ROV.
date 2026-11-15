@@ -1,0 +1,8 @@
+item,example_or_spec,quantity,estimate_eur_total,status,source_or_notes
+STM32 dev board,NUCLEO-G474RE,1,25,planned,Check Finnish distributor current stock
+Underwater thruster plus ESC,12V bidirectional model; verify PWM levels,1,115,planned,Shipping and taxes may change estimate
+IMU module,MPU6050 training module or newer equivalent,1,10,planned,3.3V-compatible logic
+Jumper wires + breadboard + passives,starter kit,1,25,planned,No motor current through breadboard
+Multimeter,DC voltage/resistance/continuity,1,25,planned,Skip if already owned
+Bench supply with current limiting,12V capable 0-10A or borrowed,1,150,optional,Insufficient for full thrust; start low current
+Wire fuse connectors mechanical test fixture,appropriate rated parts,1,45,planned,Choose after ESC current requirements verified
